@@ -1,0 +1,138 @@
+.header {
+    min-height: 560px;
+    margin: 34px auto 24px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+    border-radius: 30px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    isolation: isolate;
+}
+
+.header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        linear-gradient(90deg, rgba(15, 23, 42, 0.78) 0%, rgba(15, 23, 42, 0.5) 42%, rgba(15, 23, 42, 0.18) 100%),
+        linear-gradient(180deg, rgba(15, 23, 42, 0.08), rgba(15, 23, 42, 0.5));
+    z-index: -1;
+}
+
+.header-contents {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 18px;
+    max-width: 620px;
+    padding: 56px;
+    animation: fadeIn 1s ease;
+}
+
+.header-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 14px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.14);
+    color: #f8fafc;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    backdrop-filter: blur(8px);
+}
+
+.header-contents h2 {
+    font-weight: 800;
+    color: white;
+    line-height: 1.08;
+    font-size: clamp(32px, 5vw, 64px);
+}
+
+.header-contents p {
+    color: rgba(255, 255, 255, 0.88);
+    font-size: clamp(15px, 1.1vw, 18px);
+    line-height: 1.7;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.header-contents button,
+.header-actions a {
+    border: none;
+    color: #0f172a;
+    font-weight: 700;
+    padding: 14px 24px;
+    background: white;
+    font-size: 15px;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.22s ease, box-shadow 0.22s ease, background-color 0.22s ease;
+    text-decoration: none;
+}
+
+.header-contents button {
+    box-shadow: 0 18px 34px rgba(255, 255, 255, 0.18);
+}
+
+.header-actions a {
+    background: transparent;
+    color: white;
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    backdrop-filter: blur(8px);
+}
+
+.header-contents button:hover,
+.header-actions a:hover {
+    transform: translateY(-2px);
+}
+
+.header-actions a:hover {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width:1050px) {
+    .header {
+        min-height: 500px;
+    }
+
+    .header-contents {
+        max-width: 560px;
+        padding: 44px;
+    }
+}
+
+@media(max-width:750px) {
+    .header {
+        min-height: 460px;
+        border-radius: 22px;
+    }
+
+    .header-contents {
+        max-width: 100%;
+        padding: 28px 22px;
+    }
+
+    .header-contents p {
+        display: block;
+    }
+
+    .header-actions {
+        gap: 12px;
+    }
+
+    .header-contents button,
+    .header-actions a {
+        width: 100%;
+        justify-content: center;
+        text-align: center;
+    }
+}

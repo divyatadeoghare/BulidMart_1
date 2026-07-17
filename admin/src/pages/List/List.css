@@ -1,0 +1,160 @@
+.list-page {
+    display: grid;
+    gap: 24px;
+}
+
+.table-card {
+    padding: 24px;
+    border-radius: 24px;
+    background: var(--admin-surface);
+    border: 1px solid var(--admin-border);
+    box-shadow: var(--admin-shadow);
+}
+
+.table-toolbar {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.toolbar-search {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: 1px solid var(--admin-border);
+    border-radius: 16px;
+    padding: 12px 14px;
+    background: var(--admin-soft);
+}
+
+.toolbar-search input,
+.table-toolbar select {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--admin-text);
+}
+
+.table-toolbar select {
+    max-width: 220px;
+    border: 1px solid var(--admin-border);
+    border-radius: 16px;
+    padding: 12px 14px;
+    background: var(--admin-soft);
+}
+
+.list-table {
+    display: grid;
+    gap: 12px;
+}
+
+.list-table-format {
+    display: grid;
+    grid-template-columns: 2.3fr 1fr 1fr 1fr 1.2fr;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 18px;
+    border-radius: 18px;
+    background: var(--admin-soft);
+}
+
+.list-table-format.title {
+    background: transparent;
+    padding: 0 18px 10px;
+    color: var(--admin-muted);
+}
+
+.product-cell {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.product-cell img {
+    width: 64px;
+    height: 64px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+.product-cell strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.product-cell span {
+    color: var(--admin-muted);
+    font-size: 13px;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.table-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.table-btn {
+    border: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 12px;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+.table-btn.edit {
+    background: rgba(37, 99, 235, 0.14);
+    color: #2563eb;
+}
+
+.table-btn.delete {
+    background: rgba(239, 68, 68, 0.14);
+    color: #dc2626;
+}
+
+.empty-state {
+    color: var(--admin-muted);
+    padding-top: 12px;
+}
+
+@media (max-width: 900px) {
+    .list-table-format,
+    .list-table-format.title {
+        grid-template-columns: 1fr;
+    }
+
+    .list-table-format.title {
+        display: none;
+    }
+
+    .table-toolbar {
+        flex-direction: column;
+    }
+
+    .table-toolbar select {
+        max-width: none;
+    }
+
+    .table-actions {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 640px) {
+    .table-card {
+        padding: 18px;
+    }
+
+    .product-cell {
+        align-items: flex-start;
+    }
+}

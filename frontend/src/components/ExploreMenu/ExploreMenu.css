@@ -1,0 +1,86 @@
+.explore-menu{
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.explore-menu h1{
+    color: #0f172a;
+    font-weight: 700;
+    font-size: clamp(28px, 3vw, 36px);
+}
+
+.explore-menu-text{
+    max-width: 760px;
+    color: #64748b;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+.explore-menu-list{
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    text-align: center;
+    margin: 8px 0 12px;
+    overflow-x: scroll;
+    padding-bottom: 10px;
+}
+
+.explore-menu-list::-webkit-scrollbar{
+    display: none;
+}
+
+.explore-menu-list-item{
+    min-width: 140px;
+    padding: 14px;
+    border-radius: 24px;
+    background: #ffffff;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    box-shadow: 0 10px 24px rgba(15, 23, 42, 0.06);
+    transition: transform 0.24s ease, box-shadow 0.24s ease, border-color 0.24s ease;
+}
+
+.explore-menu-list-item:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 18px 30px rgba(15, 23, 42, 0.1);
+    border-color: rgba(30, 58, 138, 0.2);
+}
+
+.explore-menu-list-item img{
+    width: 100%;
+    min-width: 96px;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: transform 0.22s ease, border-color 0.22s ease;
+    height: 110px;
+    object-fit: cover;
+}
+
+.explore-menu-list-item .active{
+    border: 3px solid #1e3a8a;
+    padding: 2px;
+}
+
+.explore-menu-list-item p{
+    margin-top: 12px;
+    color: #334155;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.explore-menu hr{
+    margin: 6px 0 0;
+    height: 2px;
+    background-color: #e2e8f0;
+    border: none;
+}
+
+@media (max-width:1050px) {
+    .explore-menu-text{
+        max-width: 100%;
+        font-size: 14px;
+    }
+}

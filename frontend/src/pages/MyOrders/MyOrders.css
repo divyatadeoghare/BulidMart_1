@@ -1,0 +1,83 @@
+.my-orders {
+    margin: 50px 0;
+}
+
+.my-orders h2 {
+    margin-bottom: 20px;
+}
+
+.my-orders .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.my-orders-order {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr auto;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 24px;
+    border: 1px solid #f59e0b;
+    border-radius: 12px;
+    background: #fff;
+}
+
+.my-orders-order img {
+    width: 50px;
+}
+
+.my-orders-order p span {
+    color: #f59e0b;
+}
+
+.my-orders-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-end;
+    min-width: 220px;
+}
+
+.my-orders-actions button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.track-btn {
+    background: #fce7e7;
+    color: #1f2937;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.delete-btn:hover:not(:disabled) {
+    background: #dc2626;
+}
+
+.delete-btn:disabled {
+    background: #cbd5e1;
+    color: #64748b;
+    cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+    .my-orders-order {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .my-orders-actions {
+        justify-content: flex-start;
+        min-width: unset;
+        width: 100%;
+    }
+}

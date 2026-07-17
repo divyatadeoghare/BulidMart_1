@@ -1,0 +1,139 @@
+.admin-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 22px 28px;
+    border-bottom: 1px solid var(--admin-border);
+    background: color-mix(in srgb, var(--admin-surface) 86%, transparent);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+}
+
+.admin-navbar__left,
+.admin-navbar__right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.admin-navbar .logo {
+    width: 132px;
+}
+
+.admin-navbar__eyebrow {
+    color: var(--admin-muted);
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.admin-navbar h1 {
+    font-size: 24px;
+    line-height: 1.2;
+}
+
+.icon-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    border: 1px solid var(--admin-border);
+    background: var(--admin-soft);
+    color: var(--admin-text);
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.icon-btn:hover {
+    transform: translateY(-1px);
+    background: var(--admin-highlight);
+}
+
+.mobile-only {
+    display: none;
+}
+
+.admin-profile {
+    position: relative;
+}
+
+.admin-profile__trigger {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid var(--admin-border);
+    background: var(--admin-surface);
+    border-radius: 18px;
+    padding: 8px 10px 8px 8px;
+    cursor: pointer;
+    color: inherit;
+}
+
+.admin-navbar .profile {
+    width: 42px;
+    height: 42px;
+    border-radius: 14px;
+    object-fit: cover;
+}
+
+.admin-profile__text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.admin-profile__text span {
+    color: var(--admin-muted);
+    font-size: 12px;
+}
+
+.admin-profile__dropdown {
+    position: absolute;
+    top: calc(100% + 10px);
+    right: 0;
+    min-width: 180px;
+    display: grid;
+    gap: 6px;
+    background: var(--admin-surface);
+    border: 1px solid var(--admin-border);
+    border-radius: 18px;
+    padding: 10px;
+    box-shadow: var(--admin-shadow);
+}
+
+.admin-profile__dropdown button {
+    border: none;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-radius: 12px;
+    cursor: pointer;
+    color: var(--admin-text);
+}
+
+.admin-profile__dropdown button:hover {
+    background: var(--admin-soft);
+}
+
+@media (max-width: 768px) {
+    .admin-navbar {
+        padding: 18px 18px;
+    }
+
+    .mobile-only {
+        display: grid;
+    }
+
+    .admin-profile__text {
+        display: none;
+    }
+
+    .admin-navbar h1 {
+        font-size: 20px;
+    }
+}
